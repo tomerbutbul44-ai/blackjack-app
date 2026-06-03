@@ -1,0 +1,15 @@
+{
+  "name": "Blackjack Game",
+  "short_name": "Blackjack",
+  "start_url": "./blackjack.html",
+  "display": "standalone",
+  "background_color": "#228B22",
+  "theme_color": "#228B22",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Cards-A-Spade.svg/512px-Cards-A-Spade.svg.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
